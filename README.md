@@ -116,9 +116,9 @@ AI 选题 + 写作 + 公众号级排版 + 多平台分发 + 数据复盘，一�
 
 ### [zhiying-skills](https://github.com/zhiyingstudio/zhiying-skills)
 
-**19 个免费 Agent 技能 + 5 个专家包**
+**20 个免费 Agent 技能 + 5 个专家包**
 
-![Skills](https://img.shields.io/badge/技能-19-success?style=flat-square)
+![Skills](https://img.shields.io/badge/技能-20-success?style=flat-square)
 ![Experts](https://img.shields.io/badge/专家包-5-orange?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 ![Standard](https://img.shields.io/badge/标准-Agent%20Skills-blueviolet?style=flat-square)
